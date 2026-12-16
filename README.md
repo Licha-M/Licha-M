@@ -40,10 +40,5 @@ Especializado en **desarrollo web fullstack** y **programación**. Apasionado po
 
 - **Robot Autónomo con Arduino** : Sistema de control autónomo con programación en C/Arduino y modelado CAD
 - **Sitios Webs Multipropósito** : Desarrollo fullstack con HTML, CSS, JavaScript, PHP y MySQL
-- **Simulador de Procesador 32-bits** : Arquitectura digital en Logisim Evolution
-
----
-<div align="center">
-  <img src="https://licha-sigma.vercel.app/api?username=Licha-M&show_icons=true&theme=tokyonight&border_radius=15&title_color=6b3cfa&icon_color=825bfc&text_color=3c55fa&bg_color=0D1117" height="180"/>
-</div>
+- **Simulador de Procesador 32-bits** : Arquitectura digital en Logisim Evolution y Digital
 
