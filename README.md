@@ -2,7 +2,7 @@
   <img src="Banner.jpg" alt="Banner" width="100%" style="max-height: 250px; object-fit: cover; border-radius: 8px;">
 </p>
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=48&center=true&vCenter=true&width=500&height=70&color=6b3cfa&duration=4000&lines=¡Hola!+👋;Soy+Licha;Programador" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=48&center=true&vCenter=true&width=500&height=70&color=6b3cfa&duration=4000&lines=I'm+Licha;Developer" />
 </h1>
 <p align="center">
   <img src="https://img.shields.io/badge/%20Buenos%20Aires-Argentina-333?style=flat-square&logo=google-maps&logoColor=white" alt="Ubicación" style="vertical-align: middle;">
@@ -12,18 +12,18 @@
 
 Especializado en **desarrollo web fullstack** y **programación**. Apasionado por la optimización de rendimiento y soluciones integrales.
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=30&pause=1000&color=F7DF1E&center=true&vCenter=true&width=400&height=50&lines=I+❤️+JAVASCRIPT;❤️+JS+DEVELOPER" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=30&pause=1000&color=00599C&center=true&vCenter=true&width=400&height=50&lines=C's+The+Best;C+DEV" />
 </p>
 
--  Actualmente estoy aprendiendo **Arquitectura de Sistemas**
--  Pregúntame sobre **HTML, CSS, JavaScript, PHP, MySQL...o cualquier cosa**
+-  Actualmente estoy aprendiendo **Arquitectura de Sistemas e Ingenieria**
+-  Pregúntame sobre **C, JavaScript, PHP...o cualquier cosa**
 
 <br>
 
 ## 🛠️ Lenguajes y herramientas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,postgres,c,java,cs,arduino,dotnet,python" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,postgres,c,cpp,java,cs,arduino,dotnet,python" />
   <img src="https://skillicons.dev/icons?i=windows,linux" />
 </p>
 <p align="center">
